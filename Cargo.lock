@@ -1890,6 +1890,7 @@ dependencies = [
  "chrono",
  "diesel",
  "dotenvy",
+ "log",
  "poem",
  "pretty_env_logger",
  "r2d2",
